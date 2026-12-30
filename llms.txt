@@ -1,0 +1,27 @@
+# Batu Sunrise Camp
+
+> Batu Sunrise Camp adalah penyelenggara Paket Camping dan Glamping di Batu Malang, dengan basecamp di Pandanrejo, Kota Batu, Jawa Timur. Reservasi melalui WhatsApp 0812-3922-5692.
+
+## Layanan utama
+
+- Paket Camping/Glamping di Coban Rondo, Coban Putri, dan Payung Pinus. Harga Paket Sunrise melalui admin.
+- Outbound dan camping/glamping Pantai Malang Selatan, termasuk Kondang Merak, Wedi Awu, dan Goa Cina. Outbound pantai mulai Rp175.000 per peserta.
+- Gathering perusahaan dan employee gathering, termasuk kerja sama Hotel Jambuluwuk Batu.
+- Outbound, team building, dan outdoor activity di Coban Rondo, Coban Talun, Coban Rais, Coban Putri, Pantai Malang Selatan, dan Bromo. Outbound mulai Rp90.000 per peserta.
+- Paket tambahan Rafting Sungai Brantas mulai Rp225.000 per peserta, Paintball mulai Rp165.000 per peserta, dan Fun Offroad mulai Rp200.000 per peserta di Coban Talun, Coban Rondo, dan Coban Putri.
+
+## Halaman penting
+
+- Beranda: https://batusunrisecamp.com/
+- Paket: https://batusunrisecamp.com/paket
+- Layanan: https://batusunrisecamp.com/layanan
+- Tentang Kami: https://batusunrisecamp.com/tentang-kami
+- Galeri: https://batusunrisecamp.com/galeri
+- Blog: https://batusunrisecamp.com/blog
+- Basecamp di Google Maps: https://maps.app.goo.gl/sXRh9hRdG1Mo26eT9
+
+## Struktur URL
+- Artikel: https://batusunrisecamp.com/blog/panduan-camping-kota-batu
+- Paket Sunrise: https://batusunrisecamp.com/paket/sunrise-1
+- Paket lokasi: https://batusunrisecamp.com/paket/camping-coban-rondo
+- Layanan: https://batusunrisecamp.com/layanan/fun-offroad
