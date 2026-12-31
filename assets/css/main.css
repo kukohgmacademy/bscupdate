@@ -55,7 +55,7 @@
   }
 
   /* ===== Hero layar penuh ===== */
-  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 80px;color:#fff;overflow:hidden;background:radial-gradient(900px 520px at 85% 18%,rgba(167,139,250,.30),rgba(167,139,250,0) 60%),linear-gradient(120deg,#2a0a4a 0%,#3b1470 52%,#4c1d95 100%)}
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 80px;color:#fff;overflow:hidden;background:linear-gradient(100deg,rgba(42,10,74,.88) 0%,rgba(59,20,112,.72) 45%,rgba(76,29,149,.38) 100%),url('../img/pasangan-camping-tenda-oranye-batu-sunrise-camp.webp') center 32%/cover no-repeat #2a0a4a}
   /* Hero layar penuh: desktop varian banner 16:9, mobile varian portrait 3:4 dari foto asli agar tenda tidak terlalu dekat/terpotong */
   .hero::before{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--hero-yellow),var(--accent));z-index:1}
   .hero .wrap{position:relative;z-index:2;width:100%}
@@ -69,7 +69,7 @@
   .hero .social-links a{color:rgba(255,255,255,.85);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
   .hero .social-links a:hover{color:var(--hero-yellow)}
   .hero .social-links svg{width:23px;height:23px}
-  @media (max-width:768px){.hero h1{font-size:36px}.hero .typed-line{font-size:19px}}
+  @media (max-width:768px){.hero{background:linear-gradient(180deg,rgba(42,10,74,.84) 0%,rgba(59,20,112,.70) 55%,rgba(76,29,149,.46) 100%),url('../img/pasangan-camping-tenda-oranye-batu-sunrise-camp.webp') 62% 28%/cover no-repeat #2a0a4a}.hero h1{font-size:36px}.hero .typed-line{font-size:19px}}
 
   /* ===== Judul seksi ala lama (kiri + garis oranye) ===== */
   .section-title{padding-bottom:40px;position:relative}
@@ -89,14 +89,14 @@
   .highlight-cards>*{min-width:0}
   @media (max-width:860px){.highlight-cards{grid-template-columns:minmax(0,1fr);gap:20px}}
   .highlight-card{position:relative;overflow:hidden;border-radius:24px;box-shadow:0 10px 25px rgba(0,0,0,.12);width:100%;min-width:0;height:auto;background:#fff;display:flex;flex-direction:column}
-  .highlight-card img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+  .highlight-card img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:contain;background:#f5f0ff}
   .highlight-card .card-title{padding:16px 20px 18px;color:var(--heading);font-size:17px;font-weight:700;letter-spacing:.4px;line-height:1.4}
   /* Section dua kolom ala tampilan awal: gambar setinggi kolom teks,
      sejajar atas-bawah (rasio tampil mendekati 1:1), bukan 4:3 pendek di tengah */
   .values{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:stretch;margin-top:64px}
   .values>*{min-width:0}
   .values-image{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 20px 25px -5px rgba(0,0,0,.14);min-height:100%}
-  .values-image img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+  .values-image img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#f5f0ff}
   @media (max-width:920px){.values{grid-template-columns:minmax(0,1fr);margin-top:48px;gap:32px}.values-image{aspect-ratio:3/2;min-height:0}}
   @media (max-width:640px){.values-image{aspect-ratio:1/1}}
   .values-title{font-size:34px;font-weight:700;line-height:1.22;margin-bottom:20px}
@@ -114,7 +114,7 @@
   @media (max-width:860px){.features-card{grid-template-columns:minmax(0,1fr)}}
   /* Gambar kartu dua kolom mengikuti tinggi kolom teks (mendekati 1:1) */
   .feature-image{position:relative;overflow:hidden;align-self:stretch;width:100%;min-height:100%}
-  .feature-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+  .feature-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#f5f0ff}
   .feature-content{display:flex;align-items:center}
   .feature-content .inner{padding:48px}
   @media (max-width:860px){.feature-content .inner{padding:30px 26px;width:100%}.feature-image{aspect-ratio:3/2;min-height:0}}
@@ -136,7 +136,7 @@
   .card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid #e9e1fa;height:100%;min-width:0}
   .card .thumb{position:relative;flex:none;line-height:0}
   /* Thumbnail cards Paket & Layanan: rasio 3:2 saja (1200x800), watermark utuh tanpa crop */
-  .card .thumb img,.svc-thumb img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:contain;object-position:center;background:#2a0a4a}
+  .card .thumb img,.svc-thumb img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:contain;object-position:center;background:#f5f0ff}
   .svc-thumb{line-height:0}
   .card-cat{display:inline-block;align-self:flex-start;background:rgba(124,58,237,.1);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:4px 12px;border-radius:30px;margin-bottom:10px;line-height:1.45}
   .card .body{padding:24px;display:flex;flex-direction:column;flex:1;min-width:0}
@@ -171,7 +171,7 @@
      dan tanpa zoom hover. Gambar besar feature/section/hero/banner/background
      memakai foto asli tanpa watermark dengan object-fit:cover proporsional,
      kecuali gambar utama & pendukung detail Paket/Layanan (varian -detail 3:2). */
-  .card .thumb img,.svc-thumb img,.card-img img,#galeriGrid .project-card img,#potretGrid .project-card img,.detail-gallery .project-card img,.post-card .post-img img{object-fit:contain !important;object-position:center !important;background:#2a0a4a}
+  .card .thumb img,.svc-thumb img,.card-img img,#galeriGrid .project-card img,#potretGrid .project-card img,.detail-gallery .project-card img,.post-card .post-img img{object-fit:contain !important;object-position:center !important;background:#f5f0ff}
   #galeriGrid .project-card:hover img,#potretGrid .project-card:hover img,.detail-gallery .project-card:hover img{transform:none}
   #galeriGrid .galeri-label,#potretGrid .potret-label{padding:14px 18px 16px}
   #galeriGrid .galeri-label .tag,#potretGrid .potret-label .tag{display:block;color:var(--accent);font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
@@ -206,6 +206,7 @@
   .testimonial-author>div{min-width:0}
   .testimonial-author img,.verified{flex:none}
   .testimonial-author img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+  .avatar-inisial{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#7c3aed,#4c1d95);color:#fff;font-size:17px;font-weight:700;letter-spacing:.5px;border:2px solid var(--accent)}
   .testimonial-author h3{color:#fff;font-size:16px}
   .testimonial-author span{font-size:13px;color:rgba(255,255,255,.6)}
   .verified{margin-left:auto;color:#a78bfa;font-size:20px}
@@ -287,9 +288,9 @@
   @media (max-width:640px){.hero-img.detail-hero{aspect-ratio:3/2}.hero-img.article-hero{aspect-ratio:1200/630}}
   .hero-img.detail-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
   .wm-detail-view .hero-img.detail-hero{aspect-ratio:3/2}
-  .wm-detail-view .hero-img.detail-hero img{object-fit:contain;object-position:center;background:#2a0a4a}
-  .wm-detail-view .content-figure img{aspect-ratio:3/2;object-fit:contain;object-position:center;background:#2a0a4a}
-  .hero-img.article-hero img{object-fit:contain;object-position:center;background:#2a0a4a}
+  .wm-detail-view .hero-img.detail-hero img{object-fit:contain;object-position:center;background:#f5f0ff}
+  .wm-detail-view .content-figure img{aspect-ratio:3/2;object-fit:contain;object-position:center;background:#f5f0ff}
+  .hero-img.article-hero img{object-fit:contain;object-position:center;background:#f5f0ff}
   /* Ringkasan penawaran (landing detail, bukan box intisari artikel) */
   .offer-box{background:#f5f0ff;border:1px solid #ddd0f7;border-radius:18px;padding:24px 26px;margin:0 0 30px;color:#4f4f4f}
   .offer-label{font-family:"Inter",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--accent);margin:0 0 10px!important}
@@ -405,11 +406,11 @@
   .content-figure{margin:34px 0 6px}
   .content-figure img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;object-position:center;border-radius:20px;box-shadow:var(--shadow)}
   /* Semua gambar artikel 1200:630: utama, pendukung, thumbnail, Baca Juga, og:image, schema */
-  .content-figure.article-figure img{aspect-ratio:1200/630;object-fit:contain;object-position:center;background:#2a0a4a}
+  .content-figure.article-figure img{aspect-ratio:1200/630;object-fit:contain;object-position:center;background:#f5f0ff}
   .content-figure figcaption{font-size:13px;color:#6b6b6b;margin-top:10px;line-height:1.6}
   @media (max-width:640px){.content-figure{margin:28px 0 4px}.content-figure img{aspect-ratio:3/2;border-radius:16px}.content-figure.article-figure img{aspect-ratio:1200/630}}
   .beach-feature{margin-bottom:40px}
-  .home-beach-feature .feature-image{aspect-ratio:1/1;min-height:0;align-self:start;background:#fff}
+  .home-beach-feature .feature-image{aspect-ratio:1/1;min-height:0;align-self:start;background:#f5f0ff}
   .home-beach-feature .feature-image img{object-fit:contain;object-position:50% 50%}
   @media (max-width:1100px) and (min-width:861px){.home-beach-feature{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}}
   .svc .ico{width:54px;height:54px;border-radius:50%;background:rgba(124,58,237,.1);display:grid;place-items:center;color:var(--accent);margin-bottom:17px}
@@ -854,10 +855,10 @@
   .baca-juga-teks a{font-family:"Inter",sans-serif;font-weight:700;color:var(--heading);overflow-wrap:break-word}
   .baca-juga-teks a:hover{color:var(--accent)}
   .baca-juga-kategori{display:block;margin-top:3px;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:var(--accent)}
-  .article-cta{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;background:#f5f0ff;border:1px solid #ddd0f7;border-radius:20px;overflow:hidden;margin:38px 0 6px;box-shadow:var(--shadow)}
+  .article-cta{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;background:#f5f0ff;border:1px solid #ddd0f7;border-radius:20px;overflow:hidden;margin:38px 0 6px;box-shadow:var(--shadow)}
   .article-cta-img{line-height:0;min-width:0}
-  .article-cta-img img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;object-position:center}
-  .article-cta-body{padding:26px 28px;min-width:0}
+  .article-cta-img img{display:block;width:100%;height:auto;aspect-ratio:959/1200;object-fit:contain;object-position:center;background:#2a0a4a}
+  .article-cta-body{padding:26px 28px;min-width:0;align-self:center}
   .detail-grid .main .article-cta-body h2{font-size:23px;margin:6px 0 10px}
   .detail-grid .main .article-cta-body p{margin-top:0}
   .article-cta-eyebrow{font-family:"Inter",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--accent)}
@@ -918,3 +919,26 @@
     .article-table td{border-top:1px solid #e9e1fa}
     .article-table td::before{content:none}
   }
+
+  /* Homepage: foto fokus camping & glamping, box persegi 1:1 penuh tanpa pita lavender (2026-12-31) */
+  .home .highlight-card{aspect-ratio:auto}
+  .home .highlight-card img{aspect-ratio:1/1;object-fit:cover;background:none}
+  .home .values-image{aspect-ratio:1/1;align-self:center;min-height:0;border-radius:24px;overflow:hidden}
+  .home .values-image img{object-fit:cover;background:none;border-radius:24px}
+  /* Seksi feature homepage: gambar mengisi penuh separuh kartu setinggi kartu, sudut luar membulat mengikuti kartu (overflow kartu), sisi dalam lurus menempel teks (referensi Kukoh 2026-12-31) */
+  .home .features-card .feature-image{aspect-ratio:auto;align-self:stretch;min-height:100%;border-radius:0;overflow:hidden}
+  .home .features-card .feature-image img{object-fit:cover;background:none;border-radius:0}
+  @media (max-width:920px){.home .values-image{aspect-ratio:1/1}}
+  @media (max-width:860px){.home .features-card .feature-image{order:-1;aspect-ratio:3/2;min-height:0}.home .highlight-card{aspect-ratio:auto}}
+
+  /* Navbar selalu ungu gelap solid agar teks menu terbaca saat scroll (2026-12-31) */
+  header.site{background:linear-gradient(90deg,#2a0a4a,#3b1470);box-shadow:0 4px 18px rgba(42,10,74,.28)}
+  header.site.scrolled,header.site.solid{background:linear-gradient(90deg,#2a0a4a,#3b1470)}
+
+  /* Tentang Kami: 3 kartu sorotan bawah memakai foto galeri persegi penuh mengikuti box (2026-12-31) */
+  .about-highlights .highlight-card{aspect-ratio:auto}
+  .about-highlights .highlight-card img{aspect-ratio:1/1;object-fit:cover;background:none}
+.brand-logo{display:inline-flex;align-items:center;background:#fff;border-radius:12px;padding:3px 8px;line-height:0}
+.brand-logo img{height:52px;width:auto;display:block}
+footer .brand-logo img{height:72px}
+@media(max-width:640px){.brand-logo img{height:44px}footer .brand-logo img{height:64px}}
