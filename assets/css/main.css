@@ -532,7 +532,8 @@
   .cta-btn,.btn-explore,.read-more a,.filters button,.faq-tabs button{white-space:nowrap}
   .read-more a{min-height:48px}
   /* Harga selalu satu baris */
-  .svc .addon-price,.card .body p.price,.venue-card .venue-price,.book-box .price-line{white-space:nowrap;letter-spacing:-.2px}
+  .card .body p.price,.venue-card .venue-price,.book-box .price-line{white-space:nowrap;letter-spacing:-.2px}
+  .svc .addon-price{white-space:normal;line-height:1.4;overflow-wrap:break-word}
   .feature-price{white-space:normal;line-height:1.35}
   .svc .addon-price{font-size:clamp(15px,4.4vw,17px)}
   .mini-card .addon-price{font-size:clamp(14.5px,4.2vw,16px)}
@@ -790,13 +791,13 @@
       grid-template-columns:minmax(0,1fr);gap:20px}
   }
   /* Kartu square Galeri & Potret: 2 per baris di mobile agar proporsional */
-  #potretGrid .project-card.hide{display:none}
+  #potretGrid .project-card.hide,#galeriGrid .project-card.hide{display:none}
   @media (max-width:640px){#galeriGrid,#potretGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
   /* Harga utuh satu baris, tidak terpotong di tengah angka */
   .price-card .price-amount{white-space:nowrap;font-size:clamp(23px,2.4vw,27px);letter-spacing:-.3px}
   .price-body{padding:24px}
   .price-card h3{min-height:calc(1.4em*2)}
-  .card .body p.price,.svc .addon-price,.venue-card .venue-price,
+  .card .body p.price,.venue-card .venue-price,
   .book-box .price-line{white-space:nowrap}
   /* Harga utama di ringkasan penawaran tetap satu baris, tetapi catatan
      kecil di bawahnya (mis. "Harga dapat berubah...") membungkus normal
@@ -876,3 +877,44 @@
   /* Tanpa gambar sementara: kotak kosong sesuai rasio wajib */
   .img-kosong{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:120px;background:linear-gradient(135deg,#ede4ff,#f5f0ff);color:#6d28d9;font-size:13px;font-weight:600;letter-spacing:.4px;text-align:center}
   .img-kosong.rasio-3-2{aspect-ratio:3/2}.img-kosong.rasio-1200-630{aspect-ratio:1200/630}.img-kosong.rasio-1-1{aspect-ratio:1/1}.img-kosong.rasio-16-9{aspect-ratio:16/9}.img-kosong.rasio-4-3{aspect-ratio:4/3}.img-kosong.rasio-4-5{aspect-ratio:4/5}
+
+  /* Tabel artikel & box author proporsional tablet/mobile (2026-12-31) */
+  .article-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+  .article-table th,.article-table td{overflow-wrap:break-word;hyphens:auto}
+  .author-box .brand-text{flex:none;width:76px;height:76px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;background:linear-gradient(135deg,#3b1470,#7c3aed);color:#fff;border-radius:16px;padding:8px;font-size:12.5px;line-height:1.35}
+  @media (max-width:920px){
+    .article-table{font-size:13.5px;line-height:1.55}
+    .article-table caption{padding:15px 16px 11px;font-size:15px}
+    .article-table th,.article-table td{padding:10px 12px}
+    .author-box{padding:20px;gap:16px}
+    .author-box .brand-text{width:64px;height:64px;font-size:11.5px;border-radius:14px}
+    .author-box .author-name{font-size:18px}
+    .author-box .author-role{font-size:14px}
+  }
+  @media (max-width:600px){
+    .article-table caption{display:block;padding:15px 17px 6px}
+    .article-table td{padding:7px 17px;font-size:14px}
+    .author-box{flex-direction:column;align-items:flex-start;gap:13px;padding:20px}
+    .author-box .brand-text{width:58px;height:58px;font-size:10.5px;border-radius:13px}
+    .author-box .author-name{font-size:17px}
+    .author-box .author-role{font-size:14px;line-height:1.6}
+  }
+
+  /* Mobile: author rata tengah di atas, tabel artikel digeser menyamping (2026-12-31) */
+  @media (max-width:600px){
+    .author-box{flex-direction:column;align-items:center;text-align:center;gap:13px;padding:22px 20px}
+    .author-box .brand-text,.author-box img{margin:0 auto}
+    .author-box .author-text{text-align:center;width:100%}
+    .author-box .author-label,.author-box .author-name,.author-box .author-role{text-align:center}
+    .article-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#c4b5fd transparent}
+    .article-table-wrap::-webkit-scrollbar{height:6px}
+    .article-table-wrap::-webkit-scrollbar-thumb{background:#c4b5fd;border-radius:99px}
+    .article-table{display:table;width:100%;min-width:560px;font-size:13.5px;line-height:1.55}
+    .article-table caption{display:table-caption;padding:15px 16px 11px;font-size:15px}
+    .article-table thead{display:table-header-group}
+    .article-table tbody{display:table-row-group}
+    .article-table tr{display:table-row;padding:0}
+    .article-table th,.article-table td{display:table-cell;width:auto;padding:10px 12px;font-size:13.5px}
+    .article-table td{border-top:1px solid #e9e1fa}
+    .article-table td::before{content:none}
+  }
