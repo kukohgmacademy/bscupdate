@@ -1,11 +1,10 @@
 (function(){
 var WA='6282330750494';
-var y=document.getElementById('yearNow');if(y)y.textContent=new Date().getFullYear();
+var y=document.getElementById('yearNow');if(y)y.textContent=Math.max(2027,new Date().getFullYear());
 var header=document.getElementById('siteHeader'),burger=document.getElementById('burger'),links=document.getElementById('navLinks'),topBtn=document.getElementById('scrollTop');
 if(burger&&links)burger.addEventListener('click',function(){var o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Tutup menu navigasi':'Buka menu navigasi');burger.textContent=o?'✕':'☰';});
 window.addEventListener('scroll',function(){if(header)header.classList.toggle('scrolled',window.scrollY>40);if(topBtn)topBtn.classList.toggle('show',window.scrollY>600);},{passive:true});
 if(topBtn)topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
-/* online: link .html -> URL bersih; local file tetap .html */
 if(location.protocol==='http:'||location.protocol==='https:'){document.querySelectorAll('a[href$=".html"]').forEach(function(a){var h=a.getAttribute('href');if(/^(https?:|mailto:|tel:)/.test(h))return;var u=new URL(h,location.href);u.pathname=u.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'');a.href=u.pathname+u.search+u.hash;});}
 var typed=document.getElementById('typed'),phrases=['Pagi selalu lebih indah','Petualangan dimulai','Kenangan tercipta','Alam menyapa jiwa'];
 if(typed){var pi=1,ci=phrases[1].length,del=true;(function tick(){var w=phrases[pi];typed.textContent=w.slice(0,ci);var d=del?42:82;if(!del&&ci===w.length){del=true;d=2100;}else if(del&&ci===0){del=false;pi=(pi+1)%phrases.length;d=380;}else ci+=del?-1:1;setTimeout(tick,d);})();}
@@ -19,11 +18,6 @@ document.querySelectorAll('[data-scroll-target]').forEach(function(btn){btn.addE
 document.querySelectorAll('.btn-share-copy').forEach(function(btn){btn.addEventListener('click',function(){var url=btn.dataset.copyArticleUrl||location.href,label=btn.querySelector('.share-copy-label');function done(){if(label){label.textContent='Tautan Tersalin';setTimeout(function(){label.textContent='Salin Tautan'},2200);}}if(navigator.clipboard)navigator.clipboard.writeText(url).then(done).catch(done);else done();});});
 document.querySelectorAll('.book-form').forEach(function(form){var send=form.querySelector('a.btn-wa, a[class*="-send"]');if(!send)return;var preview=form.querySelector('[class*="-preview"]');function update(){var lines=['Halo Batu Sunrise Camp, saya ingin bertanya/reservasi.'];form.querySelectorAll('input,select,textarea').forEach(function(el){var v=(el.value||'').trim();var labEl=el.closest('label');var lab=(labEl?labEl.childNodes[0].textContent.trim():'')||el.getAttribute('aria-label')||el.placeholder||el.className;if(el.type==='date'&&v){var d=new Date(v+'T00:00:00');v=d.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}lines.push(lab+': '+(v||'...'));});var msg=lines.join('\n');if(preview)preview.textContent=msg;send.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);}form.querySelectorAll('input,select,textarea').forEach(function(el){el.addEventListener('input',update);el.addEventListener('change',update);});update();});
 var skip=document.getElementById('skipLink');if(skip)skip.addEventListener('click',function(e){e.preventDefault();var main=document.querySelector('main.view.active, main');if(main){main.setAttribute('tabindex','-1');main.focus({preventScroll:true});main.scrollIntoView();}});
-/* Hilangkan jeda tampil gambar kartu tanpa mengorbankan PageSpeed:
-   antrean prioritas maks 3 unduhan bersamaan, urut jarak terdekat ke
-   viewport (seri: urutan DOM, kartu pertama section selalu di depan),
-   gambar terlihat boleh menyalip + fetchpriority high, gambar jauh
-   low, tanpa preload duplikat dan tanpa eager-load semua gambar. */
 (function(){var Q=[],fly=0,flying=[];
 function dist(img){var r=img.getBoundingClientRect();if(!r.width&&!r.height)return 1e7;if(r.bottom<0)return -r.bottom;if(r.top>window.innerHeight)return r.top-window.innerHeight;return 0;}
 function pump(){if(!Q.length)return;Q.forEach(function(img){img._dist=dist(img);});
@@ -54,8 +48,6 @@ window.requestAnimationFrame(function(){tick=false;pump();});},{passive:true});
 pump();
 })();
 })();
-
-/* Pencarian artikel di halaman Blog: filter langsung tanpa reload. */
 (function(){
 var form=document.getElementById('blogSearchForm');
 if(!form)return;
