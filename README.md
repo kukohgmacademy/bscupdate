@@ -5,8 +5,8 @@ Paket multi-file lengkap untuk testing GitHub -> Cloudflare Pages.
 ## Struktur folder
 - Root: `index.html`, `tentang-kami.html`, `paket.html`, `layanan.html`, `galeri.html`, `blog.html`.
 - `blog/`: 41 artikel. Contoh URL bersih `/blog/panduan-camping-kota-batu`.
-- `paket/`: detail Paket Sunrise 1-3, lokasi Coban Rondo, Coban Putri, Payung Pinus, dan 6 paket Ground Coban Putri (Glamping, Iftar, Offroad Glamping, Offroad Picnic Lunch, Picnic Gathering, Survival Kids Adventure) termasuk regulasi ground. Contoh `/paket/sunrise-1` dan `/paket/glamping-package-coban-putri`.
-- `paket-wisata/`: 12 detail paket wisata (ATV Coban Rondo, Bromo, Bromo Madakaripura, Bromo Tumpak Sewu, Kawah Ijen, Lava Tour Semeru, Malang Jip Tour, Offroad, Pantai Malang Selatan, Rafting, Ranu Kumbolo, Tumpak Sewu). Contoh `/paket-wisata/bromo`.
+- `paket/`: detail Paket Sunrise 1-3, lokasi Coban Rondo, Coban Putri, Payung Pinus, dan 5 paket Ground Coban Putri (Glamping, Iftar, Offroad Glamping, Offroad Picnic Lunch, Picnic Gathering) termasuk regulasi ground. Contoh `/paket/sunrise-1` dan `/paket/glamping-package-coban-putri`.
+- `paket-wisata/`: 11 detail paket wisata (ATV Coban Rondo, Bromo, Bromo Madakaripura, Bromo Tumpak Sewu, Lava Tour Semeru, Malang Jip Tour, Offroad, Pantai Malang Selatan, Rafting, Ranu Kumbolo, Tumpak Sewu). Contoh `/paket-wisata/bromo`.
 - Harga Pantai Malang Selatan: Outbound Pantai saja mulai Rp175.000/peserta; Outbound Pantai + Camping mulai Rp325.000/peserta; Outbound Pantai + Glamping harga via admin.
 - `layanan/`: 7 detail layanan. Contoh `/layanan/fun-offroad`. Layanan `/layanan/camping-glamping` tetap satu halaman dengan dua seksi segmen: Paket Camping (tenda biasa, Sunrise 1/2/3 + lokasi Coban Rondo/Coban Putri/Payung Pinus) dan Paket Glamping (Glamour Camping, Ground Coban Putri), plus tabel perbandingan.
 - `assets/css/`, `assets/js/`, dan `assets/img/`: satu tempat bersama. Gambar tidak diduplikat di folder blog, paket, layanan, atau paket-wisata; halaman subfolder memakai `../assets/img/...`.
@@ -37,4 +37,4 @@ Jangan mengganti repo utama sebelum hasil repo cadangan selesai dicek.
 - `paket-kombo/`: 13 detail Paket Kombo (Camping + Offroad, Outbound + Camping, Offroad + Rafting, Camping + Paintball, Gathering + Offroad, Offroad + Paintball, Outbound + Paintball, Offroad + Picnic, Outbound + Rafting, Gathering Lengkap A, Gathering Lengkap B, Gathering Lengkap C, Adventure Lengkap). Kartu Paket Kombo hanya tampil di halaman `/paket`. Contoh `/paket-kombo/gathering-offroad`.
 
 - Page title warna gelap: seluruh background judul halaman memakai gradasi hijau gelap CSS tanpa gambar/foto; gambar tenda oranye contoh tidak dipakai di page title.
-- `404.html`: halaman tidak ditemukan (noindex, tidak masuk sitemap) dengan arahan ke Paket, Layanan, Blog, Beranda, kartu Paket Populer/Layanan/Artikel Pilihan, dan seksi Hubungi Admin via WhatsApp 0823-3075-0494. Di Cloudflare Pages file ini otomatis dipakai untuk URL yang tidak ditemukan. Total 93 HTML (92 halaman konten + 404).
+- `404.html`: halaman tidak ditemukan (noindex, tidak masuk sitemap) dengan arahan ke Paket, Layanan, Blog, Beranda, kartu Paket Populer/Layanan/Artikel Pilihan, dan seksi Hubungi Admin via WhatsApp 0823-3075-0494. Di Cloudflare Pages file ini otomatis dipakai untuk URL yang tidak ditemukan. Total 91 HTML (90 halaman konten + 404).
